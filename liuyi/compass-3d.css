@@ -1,0 +1,20 @@
+
+.compass-viewport{height:clamp(300px,46vw,500px);position:relative;overflow:hidden;border-radius:17px;background:#263c45;margin:15px 0 10px}
+.compass-viewport canvas{display:block;width:100%;height:100%}
+.compass-viewport[hidden],.compass-camera[hidden]{display:none}
+.compass-camera{margin:0 0 14px;border:1px solid #cfdde6;border-radius:12px;padding:11px 12px;background:#f5faff}
+.compass-camera summary{color:#294657}
+.compass-camera-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;padding-top:10px;align-items:end}
+.compass-camera-grid label{display:grid;gap:3px;font-size:14px}
+.compass-camera-grid input,.compass-sweep input{width:100%;margin:0;accent-color:#167481}
+.compass-camera-grid input:focus-visible,.compass-sweep input:focus-visible{outline:2px solid #2478b5;outline-offset:3px}
+.compass-sweep{margin:12px 0}
+.compass-sweep label{display:flex;justify-content:space-between;gap:8px}
+.compass-instruction{font-size:14px;margin:0;color:#4c6879}
+@media(max-width:600px){.compass-viewport{height:315px}}
+
+#pencil-handle{position:absolute;z-index:1;width:44px;height:44px;padding:0;border:0;transform:translate(-50%,-50%);background:transparent;cursor:grab;touch-action:none;box-shadow:none}
+#pencil-handle::after{content:"";display:block;width:14px;height:14px;margin:auto;background:#0b6ab2;border:2px solid white;border-radius:50%;box-shadow:0 0 0 2px #0b6ab2}
+#pencil-handle.dragging{cursor:grabbing}
+#radius-value{align-self:center;color:#294657;font-weight:bold}
+#pin-compass[aria-pressed=true]{background:#d8eeff;border-color:#63a2ce}

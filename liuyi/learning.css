@@ -1,0 +1,47 @@
+
+#topics{display:flex;gap:8px;flex-wrap:wrap;margin:-9px 0 18px}
+#topics button{font-size:15px}
+#topics [aria-pressed=true]{background:#e0efe5;border-color:#5a987f}
+#task[hidden]{display:none}
+textarea,.scene-input{font:inherit;color:inherit;width:100%;background:white;border:1px solid #9eb5ac;padding:10px;border-radius:10px}
+textarea:focus-visible{outline:3px solid #4383ca}
+.lesson-block{border-top:1px solid #e3e9e3;padding:15px 0}
+.lesson-block label{display:block;font-weight:bold;margin-bottom:5px}
+.lesson-block p{margin-bottom:8px}
+.scene-ref{padding:12px;background:#edf5eb;border-radius:10px;margin-top:8px}
+.lab-board{display:block;width:100%;aspect-ratio:2.5;background:#f0f6fb;border-radius:15px;margin:15px 0}
+.lab-controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.lab-controls button{padding:8px 11px}
+.lab-range{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.lab-range input{width:min(215px,100%);accent-color:#195b4d}
+#lab-status{min-height:3em;margin:8px 0;color:#364e48}
+#lesson label[for]{font-weight:bold}
+
+
+.review-series{display:flex;gap:7px;flex-wrap:wrap;margin:5px 0 14px}
+.review-series button{padding:7px 11px;font-size:14px}
+.review-series [aria-pressed=true]{background:#215e58;color:white;border-color:#215e58}
+.review-context{margin-bottom:10px}
+.review-context p{margin:8px 0;color:#48605a}
+.review-passage{background:#fff4e3;border-radius:14px;padding:15px 18px;margin:13px 0;white-space:pre-line;line-height:1.85;font-size:19px}
+.review-field{display:grid;gap:6px;margin:12px 0}
+.review-field label{font-weight:600}
+.review-field input,.review-field select{width:100%;max-width:100%}
+#review-feedback{margin-top:12px;overflow-wrap:anywhere}
+
+.category-levels{margin:0 0 12px;padding:10px 12px;border:1px solid #d2e1e7;border-radius:12px;background:#f4fafc}
+.category-levels legend{font-weight:700;padding:0 4px}
+.category-levels button{font-size:14px}
+.category-levels [aria-pressed=true]{background:#215e58;color:white;border-color:#215e58}
+.review-hint{margin:6px 0}
+.practice-toast{position:fixed;z-index:10;right:18px;bottom:20px;max-width:calc(100vw - 36px);border:1px solid #ecbfcb;background:#fff6f8;color:#713547;box-shadow:0 8px 25px #49323930;border-radius:16px;padding:10px 16px;pointer-events:none;opacity:0;transform:translateY(12px);transition:opacity .2s,transform .2s}
+.practice-toast.visible{opacity:1;transform:translateY(0)}
+.practice-like{display:inline-block;margin-right:8px;font-size:23px}
+.visible .practice-like{animation:practice-like .48s ease-out both}
+@keyframes practice-like{0%{transform:scale(.35) rotate(-18deg)}65%{transform:scale(1.35) rotate(8deg)}100%{transform:scale(1)}}
+.garden-flowers{min-height:60px;margin:8px 0 14px;padding:10px;background:#fdf0f5;border-radius:14px;font-size:25px;overflow-wrap:anywhere;letter-spacing:3px}
+.garden-milestones{list-style:none;padding:0;display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.garden-milestones li{display:grid;gap:3px;padding:8px;border-radius:12px;background:#f4f6f6}
+.garden-milestones li.unlocked{background:#e8f5e8;color:#23573e}
+.garden-milestones span{font-size:23px}
+@media(prefers-reduced-motion:reduce){.practice-toast{transition:none}.visible .practice-like{animation:none}}
